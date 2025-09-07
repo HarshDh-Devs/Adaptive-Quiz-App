@@ -1,0 +1,22 @@
+1747151563902	Move 'mysql-connector-j-8.0.33.jar' to 'lib'
+1747151570491	Move 'web.xml' to 'WEB-INF'
+1747151589977	Move 5 resources to 'webapp'
+1747151634963	Move 4 resources to 'java'
+1747151709110	Move 'css' to 'webapp'
+1747153716265	Rename resource 'style.css'
+1747153748378	Delete elements
+1747153812212	Move 'login.jsp' to 'views'
+1747153831105	Move 'dashboard.jsp' to 'views'
+1747153837494	Move 'quiz.jsp' to 'views'
+1747154273103	Move 'dao' to 'com'
+1747154284303	Move 'dao' to 'java'
+1747154313770	Delete element
+1747154322055	Delete element
+1747154328908	Move 'dao' to 'adaptivelearning'
+1747154340000	Move 'model' to 'adaptivelearning'
+1747154466137	Delete element
+1747154470070	Delete element
+1747154504538	Delete element
+1747154955167	Delete element
+1747155122365	Delete element
+1747155200205	Move 3 resources to 'webapp'
