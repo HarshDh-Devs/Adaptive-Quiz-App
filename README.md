@@ -40,3 +40,16 @@ What makes this system unique is its **adaptive behavior**:
 - **Libraries**: MySQL Connector (8.0.33)  
 
 ---
+
+## Project Images
+<img width="1018" height="619" alt="Image" src="https://github.com/user-attachments/assets/24847360-6928-4752-9988-1a883a3b8a7d" />
+---
+<img width="1117" height="754" alt="Image" src="https://github.com/user-attachments/assets/aa3c5f22-97af-438c-a816-c9550f6674c5" />
+---
+<img width="972" height="635" alt="Image" src="https://github.com/user-attachments/assets/0ea0ed13-351b-4451-b4c0-53a3f1d0d79d" />
+---
+<img width="1010" height="803" alt="Image" src="https://github.com/user-attachments/assets/4cb75f10-e2c6-4cf4-af6f-d48df69b62c2" />
+---
+<img width="933" height="576" alt="Image" src="https://github.com/user-attachments/assets/a2dfb283-1a73-4a5b-bec7-1fefdd0b1141" />
+---
+<img width="891" height="518" alt="Image" src="https://github.com/user-attachments/assets/516bba49-8fd7-44a4-a7ec-fcaea7db0324" />
